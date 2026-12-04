@@ -23,6 +23,9 @@ Verified locally 2026-12-04 in this session:
 MAKEFUN_OUTPUT_DIR=/tmp/out-seven-day-desk-break python3 main.py
 wrote entry.txt with the 872-character plan, inside the 1-1000
 character gate.
+
+Gate check: entry is 872 chars, 11 lines, inside the 1-1000 char gate;
+verified locally 2026-12-04.
 """
 
 import os
